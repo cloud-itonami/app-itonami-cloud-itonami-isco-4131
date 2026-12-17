@@ -1,22 +1,16 @@
-export {
-  approveGovernorGate,
-  completeTranscriptionJob,
-  flagTypedOutputForReview,
-  initiateDocumentScan,
-  logAuditLedgerEntry,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  AuditLedgerEntry,
-  GovernorGate,
-  ScanningRobot,
-  SourceDocument,
-  TranscriptionJob,
-  TypedOutput,
+  RepositoryAnchor,
+  Isco4131ConceptNode,
+  Isco4131CrosswalkEdge,
+  Isco4131Receipt,
+  Isco4131SchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
