@@ -1,5 +1,3 @@
-export { approveGovernorGate } from './actions/approveGovernorGate.js';
-export { completeTranscriptionJob } from './actions/completeTranscriptionJob.js';
-export { flagTypedOutputForReview } from './actions/flagTypedOutputForReview.js';
-export { initiateDocumentScan } from './actions/initiateDocumentScan.js';
-export { logAuditLedgerEntry } from './actions/logAuditLedgerEntry.js';
+export { confirmTaxonomyScheme } from './actions/confirmTaxonomyScheme.js';
+export { recordCrosswalkEdge } from './actions/recordCrosswalkEdge.js';
+export { registerConceptNode } from './actions/registerConceptNode.js';
